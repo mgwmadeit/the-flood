@@ -1,8 +1,8 @@
-# BeatDrop: audio fingerprinting for a music catalog
+# The Flood: audio fingerprinting for a music catalog
 
 Finds out whether a beat is **already on a YouTube channel**, even if it was re-encoded, tagged or renamed.
 
-I'm a producer with a big beat folder and a channel full of old uploads under different titles. File names couldn't tell me what was already posted, so this checks by sound. It is the duplicate-check engine from BeatDrop, my automated YouTube uploader (the rest of the app is private).
+I'm a producer with a big beat folder and a channel full of old uploads under different titles. File names couldn't tell me what was already posted, so this checks by sound. It is the duplicate-check engine from The Flood, my automated YouTube uploader (the rest of the app is private).
 
 ## How it works
 | Script | Method |
